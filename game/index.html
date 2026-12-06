@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Last Lighthouse — a point and click game</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <header id="titlebar">
+    <span id="game-title">THE LAST LIGHTHOUSE</span>
+    <span id="objective">Relight the lamp before the supply ship passes.</span>
+    <span id="clock">11:04 PM — storm rising</span>
+  </header>
+  <div id="scene-wrap">
+    <canvas id="scene" width="1280" height="600"></canvas>
+    <div id="hotspot-label" class="hidden"></div>
+  </div>
+  <div id="dialogue">
+    <span id="speaker">MARA</span>
+    <span id="line">The lamp has been dark for an hour. If the Meridian passes blind tonight, nobody eats this winter.</span>
+  </div>
+  <div id="inventory">
+    <span id="inv-title">PACK</span>
+    <div id="inv-slots"></div>
+    <span id="hint">Click a place to walk there. Click a glowing ring to use it. Click an item, then a ring, to use the item there. Keys 1–7 pick a ring; Enter uses it.</span>
+  </div>
+  <div id="win-banner" class="hidden">
+    <div id="win-title">THE LIGHT IS BACK</div>
+    <div id="win-sub">The Meridian answers with three blasts of her horn. Grey Gull keeps its light — and its keeper.</div>
+    <button id="again">Play again</button>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
